@@ -1,1 +1,8 @@
-﻿{"version":"0.1.0","url":"","sha256":"","notes":"","mandatory":false}
+{
+    "version":  "9.9.9",
+    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/913358721",
+    "sha256":  "a35e9440bbd829c75424a8077c27dd32d6f017ea649244cd52f8e1d9b892946b",
+    "notes":  "Test guncellemesi",
+    "mandatory":  false,
+    "publishedAt":  "2026-12-21"
+}
