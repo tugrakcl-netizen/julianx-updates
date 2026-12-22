@@ -1,10 +1,10 @@
 {
-    "version":  "0.1.4",
-    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/924063018",
-    "sha256":  "7e1d1e84c0b71c481957151ad1baa69ee6c0083f7218751917b35be78882cb76",
-    "notes":  "## ✨ Yeni Özellikler\n\n- 🤖 **Android otomatik güncelleme**: Yeni APK indirilir, SHA-256 ile doğrulanır ve kurulum ekranı açılır\n- 🆕 **\"Neler değişti?\" ekranı Android\u0027de de**: Güncelleme sonrası yenilikler gösterilir\n- 🧹 **Eski güncelleme dosyası temizlenir**: Windows\u0027ta geçici indirilen exe otomatik silinir\n\n## 🎨 Arayüz\n\n- Android\u0027de güncelleme bildirimi, sürüm notlarıyla birlikte gösterilir\n\n## ⚙️ Altyapı\n\n- `update.json` artık `apkUrl` ve `apkSha256` alanlarını da içerir\n- Kurulumdan önce APK bütünlüğü doğrulanır; bozuk indirme kurulmaz",
+    "version":  "0.1.5",
+    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/924113866",
+    "sha256":  "475b649eeb19be792506d288df0a0279f5292dda44a3e03d7ecfa69df9e4a29c",
+    "notes":  "## ✨ Yeni Özellikler\n\n- 🖥️ **Masaüstü ve Başlat menüsü kısayolu**: Uygulama ilk açılışta kendini kurar, kısayolları oluşturur\n- 🗂️ **\"Yüklü uygulamalar\" kaydı**: Julianx artık Ayarlar → Uygulamalar listesinde görünür\n- 🧹 **Düzgün kaldırma**: Kaldırınca kısayollar, kayıt ve uygulama dosyaları temizlenir\n- 🔄 **Güncelleme sonrası temizlik**: Geçici indirilen exe otomatik silinir\n\n## ⚙️ Altyapı\n\n- Kurulum kullanıcı bazlıdır (`%LOCALAPPDATA%\\Programs\\Julianx`) → otomatik güncelleme yönetici izni istemez\n- Komut satırı seçenekleri: `--uninstall`, `--install-only`, `--portable`",
     "mandatory":  false,
     "publishedAt":  "2026-12-23",
-    "apkUrl":  "https://github.com/tugrakcl-netizen/julianx-updates/releases/download/v0.1.4/Julianx.apk",
-    "apkSha256":  "e9aa11b4538a0e962100b807614cbfae6169366d4a11777cc34f8521ef0bf77e"
+    "apkUrl":  "https://github.com/tugrakcl-netizen/julianx-updates/releases/download/v0.1.5/Julianx.apk",
+    "apkSha256":  "7c6995c33dd950b7ded1878ce06f28c10ce841df3ff79a45136cb45e836db3e2"
 }
