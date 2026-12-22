@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.2",
-    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/923503418",
-    "sha256":  "49dba9ed254c670371d1cac24615c239c3c4cbd1705392066e03c87cac90576f",
-    "notes":  "Julianx v0.1.2",
+    "version":  "0.1.3",
+    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/924028103",
+    "sha256":  "f84a191c0b6a0cdc23e103f2e8687f299c5b795137637418564518491f48f92a",
+    "notes":  "## ✨ Yeni Özellikler\n\n- 🤖 **Android (APK) sürümü**: Aynı arayüz, aynı renkler - telefonlar için `Julianx.apk`\n- 📲 **Sitede tek tıkla APK indirme**: GitHub sekmesi açılmadan doğrudan indirir\n- 🆕 **\"Neler değişti?\" ekranı**: Güncelleme kurulduktan sonra yeni sürümde eklenenler gösterilir\n- 🏷️ **Sürüm etiketi**: Uygulamanın sürümü sağ altta her zaman görünür\n\n## 🎨 Arayüz\n\n- Güncelleme notları uygulama içinde başlık ve maddeler halinde okunur\n- Mobilde sürüm etiketi alt gezinme çubuğunun üstünde durur\n\n## ⚙️ Altyapı\n\n- Rust API sunucusu Android\u0027de APK\u0027nın içinde çalışır (JNI + WebView)\n- `build.bat` artık Windows exe ile birlikte APK\u0027yı da derler ve GitHub\u0027a yükler",
     "mandatory":  false,
-    "publishedAt":  "2026-12-22"
+    "publishedAt":  "2026-12-23"
 }
