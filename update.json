@@ -1,8 +1,8 @@
 {
-    "version":  "9.9.9",
-    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/913404330",
-    "sha256":  "550a5d9a0ac4fd447581ba40cd1ab74cfc12c862fa38c21f456b98e723e13bf5",
-    "notes":  "Test guncellemesi",
+    "version":  "0.1.2",
+    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/923471162",
+    "sha256":  "49dba9ed254c670371d1cac24615c239c3c4cbd1705392066e03c87cac90576f",
+    "notes":  "Julianx v0.1.2",
     "mandatory":  false,
-    "publishedAt":  "2026-12-21"
+    "publishedAt":  "2026-12-22"
 }
