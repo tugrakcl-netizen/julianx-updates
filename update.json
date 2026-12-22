@@ -1,10 +1,10 @@
 {
-    "version":  "0.1.5",
-    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/924113866",
-    "sha256":  "475b649eeb19be792506d288df0a0279f5292dda44a3e03d7ecfa69df9e4a29c",
-    "notes":  "## ✨ Yeni Özellikler\n\n- 🖥️ **Masaüstü ve Başlat menüsü kısayolu**: Uygulama ilk açılışta kendini kurar, kısayolları oluşturur\n- 🗂️ **\"Yüklü uygulamalar\" kaydı**: Julianx artık Ayarlar → Uygulamalar listesinde görünür\n- 🧹 **Düzgün kaldırma**: Kaldırınca kısayollar, kayıt ve uygulama dosyaları temizlenir\n- 🔄 **Güncelleme sonrası temizlik**: Geçici indirilen exe otomatik silinir\n\n## ⚙️ Altyapı\n\n- Kurulum kullanıcı bazlıdır (`%LOCALAPPDATA%\\Programs\\Julianx`) → otomatik güncelleme yönetici izni istemez\n- Komut satırı seçenekleri: `--uninstall`, `--install-only`, `--portable`",
+    "version":  "0.1.6",
+    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/924154918",
+    "sha256":  "cc920b1146c436d742b56a4fa4bab4d76f5297098e6f1926c5457b3d7ef76022",
+    "notes":  "## 🛠️ Düzeltmeler\n\n- 🧹 **Kaldırma düzeltildi**: Uygulama açıkken kaldırınca exe silinmiyor ve kısayollar kalıyordu\n- 💥 Kaldırma önce çalışan Julianx kopyalarını kapatır; sonra kısayolları, \"Uygulamalar\" kaydını ve dosyaları temizler\n- 📝 Kaldırma adımları `%TEMP%\\julianx-uninstall.log` dosyasına yazılır (sorun çıkarsa teşhis için)\n\n## ✨ Hatırlatma\n\n- 🖥️ İlk açılışta masaüstü + Başlat menüsü kısayolu oluşur\n- 🗂️ Julianx, Ayarlar → Uygulamalar listesinde görünür\n- 🔄 Hem Windows exe hem Android APK kendini günceller",
     "mandatory":  false,
     "publishedAt":  "2026-12-23",
-    "apkUrl":  "https://github.com/tugrakcl-netizen/julianx-updates/releases/download/v0.1.5/Julianx.apk",
-    "apkSha256":  "7c6995c33dd950b7ded1878ce06f28c10ce841df3ff79a45136cb45e836db3e2"
+    "apkUrl":  "https://github.com/tugrakcl-netizen/julianx-updates/releases/download/v0.1.6/Julianx.apk",
+    "apkSha256":  "e191c868f69b34622e8c4e93848d2635f1f0241d695880b8668c85b13020cbe2"
 }
