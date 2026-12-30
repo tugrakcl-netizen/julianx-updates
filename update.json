@@ -1,10 +1,10 @@
 {
-    "version":  "0.1.8",
-    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/941797522",
-    "sha256":  "c9499d6993c8f62c675881dddffa092d15f3c6f131907c010632ef057a112bda",
+    "version":  "0.1.9",
+    "url":  "https://api.github.com/repos/tugrakcl-netizen/julianx-updates/releases/assets/972493905",
+    "sha256":  "c1d9caad2aa70897d08af73294664a7950f8faecff912062002c53404772dc74",
     "notes":  "## 🛠️ Düzeltmeler\n\n- 🧹 **Kaldırma düzeltildi**: Uygulama açıkken kaldırınca exe silinmiyor ve kısayollar kalıyordu\n- 💥 Kaldırma önce çalışan Julianx kopyalarını kapatır; sonra kısayolları, \"Uygulamalar\" kaydını ve dosyaları temizler\n- 📝 Kaldırma adımları `%TEMP%\\julianx-uninstall.log` dosyasına yazılır (sorun çıkarsa teşhis için)\n\n## ✨ Hatırlatma\n\n- 🖥️ İlk açılışta masaüstü + Başlat menüsü kısayolu oluşur\n- 🗂️ Julianx, Ayarlar → Uygulamalar listesinde görünür\n- 🔄 Hem Windows exe hem Android APK kendini günceller",
     "mandatory":  false,
-    "publishedAt":  "2026-12-25",
-    "apkUrl":  "https://github.com/tugrakcl-netizen/julianx-updates/releases/download/v0.1.8/Julianx.apk",
-    "apkSha256":  "e4e9d58302e02980d854f107f0811fac05281ba84c3c7d7f20a87451a1f628fe"
+    "publishedAt":  "2026-12-30",
+    "apkUrl":  "https://github.com/tugrakcl-netizen/julianx-updates/releases/download/v0.1.9/Julianx.apk",
+    "apkSha256":  "9521d887e673ce72e6af9f5912a885233c5c557438fa358d9a54391ae9dedcc6"
 }
